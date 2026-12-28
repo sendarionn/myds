@@ -1,6 +1,6 @@
 # myds
 
-Macのカメラで顔を追跡し、指向性スピーカーを載せた2軸サーボ（Pan・Tilt）の角度を制御するmacOSアプリ
+Macのカメラで顔を追跡し、指向性スピーカーを載せた2軸サーボ（Pan・Tilt）の角度を制御するmacOSアプリ。
 
 ## アプリのビルドとインストール
 
@@ -96,5 +96,5 @@ python3 -m venv .venv
 | `myds.spec` | PyInstallerのビルド設定 |
 | `scripts/build.sh` | アプリのビルド |
 
-カメラとスピーカーの位置差は `TrackingSettings.speaker_offset_m` で補正できる構造にしてある（顔幅から距離を推定）
-既定値は0で、補正は行わない
+カメラとスピーカーの位置差は `TrackingSettings.speaker_offset_m` で補正できる構造にしてある（顔幅から距離を推定）。
+既定値は0で、補正は行わない。
